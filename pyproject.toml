@@ -1,0 +1,14 @@
+[project]
+name = "ai-agents-and-harnesses-foundations"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "black>=26.12.0",
+    "isort>=9.0.2",
+    "langchain>=1.5.2",
+    "langchain-core>=1.9.2",
+    "langchain-openai>=1.8.8",
+    "python-dotenv>=1.2.4",
+]
